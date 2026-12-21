@@ -1,0 +1,44 @@
+# Python / uv
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.uv/
+dist/
+build/
+*.egg-info/
+
+# Narzędzia jakości i testy
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Sekrety i lokalne środowisko
+.env
+.env.*
+!.env.example
+
+# Prywatne / duże dokumenty PDF (nie commitować!)
+data/private/
+*.private.pdf
+uploads/
+tmp/
+
+# IDE i OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Lokalne notatki i agenci
+.agents/
+.cursor/
+AGENTS.md
+docs/
